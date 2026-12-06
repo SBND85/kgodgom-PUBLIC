@@ -1,0 +1,540 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>English travel helper for Korea: Ask GodGom (powered by Claude), survival cards and YouTube Shorts | K-GodGom</title>
+  <meta name="description" content="K-GodGom is an English travel helper for visitors to Korea: Ask GodGom, a no-sign-up chatbot powered by Claude, plus 12 survival cards and YouTube Shorts.">
+  <link rel="canonical" href="/">
+  <meta name="theme-color" content="#F6EFE3">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="K-GodGom">
+  <meta property="og:title" content="K-GodGom: English travel helper for Korea. Ask GodGom (powered by Claude), survival cards, YouTube Shorts">
+  <meta property="og:description" content="Ask GodGom (powered by Claude) answers Korea travel questions in your language. Survival cards and YouTube Shorts for visitors who can't read Korean. Live now, no sign-up.">
+  <meta property="og:url" content="/">
+  <meta property="og:image" content="/assets/img/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="GodGom, the gat-wearing Korean bear who answers travel questions">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="K-GodGom: English travel helper for Korea">
+  <meta name="twitter:description" content="Ask GodGom (powered by Claude), survival cards and YouTube Shorts for visitors to Korea.">
+
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Nunito:wght@400;600;700;800&display=swap">
+  <link rel="preload" as="image" href="assets/img/godgom-cutout.webp" fetchpriority="high">
+  <script>document.documentElement.classList.add("js");setTimeout(function(){if(!window.__kgReady)document.documentElement.classList.remove("js")},3000)</script>
+  <link rel="stylesheet" href="assets/css/style.css?v=20261011a">
+  <link rel="stylesheet" href="assets/css/pages.css?v=20261011a">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Ask GodGom",
+    "applicationCategory": "TravelApplication",
+    "operatingSystem": "Any (web browser)",
+    "inLanguage": ["en", "es", "id", "th", "ja"],
+    "description": "A no-sign-up chatbot for visitors to Korea, with survival cards and place stories. Fronted by GodGom, a gat-wearing Korean bear.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+    "publisher": { "@type": "Organization", "name": "K-GodGom" }
+  }
+  </script>
+</head>
+<body class="has-mnav">
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="exp" aria-hidden="true"><span class="exp__label">EXP</span><span class="exp__track"><span class="exp__fill"></span></span></div>
+    <div class="site-header__row wrap">
+      <a class="brand" href="#top" aria-label="K-GodGom home">
+        <img class="brand__face sprite" src="assets/img/px/sprite-godgom-face.png" width="32" height="32" alt="">
+        <span class="brand__name">K-GodGom</span>
+        <span class="brand__ko" lang="ko">갓곰</span>
+      </a>
+      <nav class="nav" id="site-nav" aria-label="Main">
+        <a href="#try">Ask GodGom</a>
+        <a href="#claude">How it uses Claude</a>
+        <a href="#youtube">YouTube</a>
+        <a href="/guides">Guides</a>
+        <a href="/about">About us</a>
+        <a href="#about">Mascot</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="site-header__tools">
+        <button class="icon-btn" type="button" id="sound-toggle" aria-pressed="false" aria-label="SFX (8-bit sound effects)">
+          <span class="icon-btn__label">SFX</span><span class="icon-btn__state" aria-hidden="true">OFF</span>
+        </button>
+        <button class="icon-btn icon-btn--menu" type="button" id="menu-toggle" aria-expanded="false" aria-controls="site-nav">
+          <span class="icon-btn__label">MENU</span>
+        </button>
+      </div>
+    </div>
+    <div class="saekdong" aria-hidden="true"></div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero dots" id="home" aria-labelledby="hero-title">
+      <div class="hero__sky" aria-hidden="true">
+        <img class="cloud cloud--1" src="assets/img/px/icon-cloud.svg" alt="">
+        <img class="cloud cloud--2" src="assets/img/px/icon-cloud.svg" alt="">
+        <img class="cloud cloud--3" src="assets/img/px/icon-cloud.svg" alt="">
+      </div>
+      <div class="hero__inner wrap">
+        <div class="hero__copy">
+          <p class="chip chip--honey reveal"><img src="assets/img/px/icon-star.svg" alt="" width="16" height="16"> Live now · no sign-up</p>
+          <h1 class="hero__title reveal" id="hero-title">English <span class="hl">travel helper</span> for Korea.</h1>
+          <p class="hero__lead reveal"><em>Ask GodGom</em> answers your Korea travel questions in your language and is powered by Claude. Add <em>12 survival cards</em> for the moments you get stuck (T-money, subway, pharmacy, emergencies) and <em>YouTube Shorts</em> that explain life in Korea. Fronted by GodGom (<span lang="ko">갓곰</span>), a bear in a traditional <em>gat</em>.</p>
+          <div class="hero__cta reveal">
+            <a class="px-btn px-btn--primary" href="/app/" data-sfx="start">▶ Open Ask GodGom (live)</a>
+            <a class="px-btn" href="#youtube" data-sfx="select">Watch Shorts</a>
+            <a class="px-btn" href="/about" data-sfx="select">About GodGom</a>
+          </div>
+          <p class="hero__promise reveal"><img src="assets/img/px/icon-sparkle.svg" alt="" width="16" height="16"> AI answers can be wrong. Check important details with official sources.</p>
+        </div>
+
+        <div class="hero__stage" id="hero-stage">
+          <div class="floaty" style="--x:6%;--y:16%;--d:1.2;--t:0s" aria-hidden="true"><img src="assets/img/px/icon-kimbap.svg" alt=""></div>
+          <div class="floaty" style="--x:82%;--y:10%;--d:.8;--t:-1.4s" aria-hidden="true"><img src="assets/img/px/icon-tmoney.svg" alt=""></div>
+          <div class="floaty" style="--x:88%;--y:56%;--d:1.4;--t:-.6s" aria-hidden="true"><img src="assets/img/px/icon-subway.svg" alt="" loading="lazy" decoding="async"></div>
+          <div class="floaty" style="--x:2%;--y:62%;--d:1;--t:-2.1s" aria-hidden="true"><img src="assets/img/px/icon-blossom.svg" alt="" loading="lazy" decoding="async"></div>
+          <div class="floaty floaty--sm" style="--x:70%;--y:30%;--d:.6;--t:-.9s" aria-hidden="true"><img src="assets/img/px/icon-heart.svg" alt="" loading="lazy" decoding="async"></div>
+          <div class="floaty" style="--x:12%;--y:84%;--d:.9;--t:-3s" aria-hidden="true"><img src="assets/img/px/icon-ramyeon.svg" alt="" loading="lazy" decoding="async"></div>
+          <div class="twinkle" style="--x:24%;--y:8%;--t:0s" aria-hidden="true"><img src="assets/img/px/icon-sparkle.svg" alt="" loading="lazy" decoding="async"></div>
+          <div class="twinkle" style="--x:62%;--y:4%;--t:-.7s" aria-hidden="true"><img src="assets/img/px/icon-sparkle.svg" alt="" loading="lazy" decoding="async"></div>
+          <div class="twinkle" style="--x:94%;--y:34%;--t:-1.3s" aria-hidden="true"><img src="assets/img/px/icon-star.svg" alt="" loading="lazy" decoding="async"></div>
+
+          <button class="dialog hero__dialog" type="button" id="hero-dialog" aria-label="Next greeting" aria-describedby="hero-line">
+            <span class="dialog__name" aria-hidden="true">GODGOM</span>
+            <span class="dialog__text" id="hero-typer" aria-hidden="true">Annyeong! <span lang="ko">안녕!</span></span>
+            <span class="dialog__caret" aria-hidden="true">▼</span>
+          </button>
+          <span class="sr-only" id="hero-line">GodGom says: Annyeong! 안녕!</span>
+
+          <button class="bear" type="button" id="bear" aria-label="Pat GodGom">
+            <span class="bear__body">
+              <img class="bear__img" src="assets/img/godgom-cutout.webp" alt="GodGom, a honey-brown bear in a black gat hat, white jeogori and navy hanbok vest" width="553" height="960" fetchpriority="high" loading="lazy" decoding="async">
+            </span>
+            <span class="bear__shadow" aria-hidden="true"></span>
+          </button>
+          <p class="hero__hint" aria-hidden="true">PAT HIM ▲</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker__track">
+        <span>안녕 ANNYEONG</span><i>✦</i><span>T-MONEY</span><i>✦</i><span>KIMBAP</span><i>✦</i><span>HAN RIVER RAMYEON</span><i>✦</i><span>감사합니다 GAMSAHAMNIDA</span><i>✦</i><span>PALACE WALKS</span><i>✦</i><span>편의점 PYEONUIJEOM</span><i>✦</i><span>CHERRY BLOSSOMS</span><i>✦</i><span>1330 TRAVEL HOTLINE</span><i>✦</i>
+        <span>안녕 ANNYEONG</span><i>✦</i><span>T-MONEY</span><i>✦</i><span>KIMBAP</span><i>✦</i><span>HAN RIVER RAMYEON</span><i>✦</i><span>감사합니다 GAMSAHAMNIDA</span><i>✦</i><span>PALACE WALKS</span><i>✦</i><span>편의점 PYEONUIJEOM</span><i>✦</i><span>CHERRY BLOSSOMS</span><i>✦</i><span>1330 TRAVEL HOTLINE</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- ============ QUESTS ============ -->
+    <section class="section quests" id="quests" aria-labelledby="quests-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="kicker">What we build</p>
+          <h2 id="quests-title">Three parts, one travel helper</h2>
+          <p class="section-lead">Ask GodGom, survival cards and YouTube Shorts. The chatbot, the cards and three Claude tools (menu/sign photo translator, medicine label reader, phrase cards) are live today at <a href="/app/">the app</a>.</p>
+        </header>
+        <div class="quest-grid">
+          <article class="quest px-frame reveal">
+            <div class="quest__media"><img src="assets/img/scenes/subway.webp" alt="GodGom holding a strap on a Seoul subway train at night" width="640" height="640" loading="lazy"></div>
+            <div class="quest__body">
+              <p class="quest__meta"><span>01</span><span class="chip chip--green">Live</span></p>
+              <h3><img src="assets/img/px/icon-chat.svg" alt="" width="32" height="32" loading="lazy" decoding="async"> Ask GodGom</h3>
+              <p>A travel chatbot with no sign-up. Ask in English, Español, Bahasa Indonesia, ภาษาไทย or 日本語 and GodGom answers in the language you write in. Emergency numbers 112, 119 and 1330 are always on screen.</p>
+              <p class="quest__note">Powered by Claude, from Anthropic. <a href="/app/">Open the app</a> · <a href="#claude">How it works</a></p>
+            </div>
+          </article>
+          <article class="quest px-frame reveal">
+            <div class="quest__media"><img src="assets/img/scenes/palace.webp" alt="3D GodGom standing in a Korean palace courtyard" width="640" height="640" loading="lazy"></div>
+            <div class="quest__body">
+              <p class="quest__meta"><span>02</span><span class="chip chip--pink">On YouTube</span></p>
+              <h3><img src="assets/img/px/icon-play.svg" alt="" width="32" height="32" loading="lazy" decoding="async"> YouTube Shorts</h3>
+              <p>Short videos about everyday life and travel in Korea, from tipping to the subway. The channel has 30+ public videos (as of 2026-10-11).</p>
+              <p class="quest__note">On YouTube <a href="https://www.youtube.com/@kgodgom">@kgodgom</a>.</p>
+            </div>
+          </article>
+          <article class="quest px-frame reveal">
+            <div class="quest__media"><img src="assets/img/scenes/arrival.webp" alt="GodGom with a suitcase in the arrivals hall of Incheon Airport" width="640" height="640" loading="lazy"></div>
+            <div class="quest__body">
+              <p class="quest__meta"><span>03</span><span class="chip chip--green">Live in the app</span></p>
+              <h3><img src="assets/img/px/icon-tmoney.svg" alt="" width="32" height="32" loading="lazy" decoding="async"> Survival cards and place stories</h3>
+              <p>12 step-by-step cards for the moments you get stuck (T-money, subway transfers, convenience stores, pharmacies, emergencies), each with a Korean phrase you can play aloud, plus 5 place stories. Cards and places also work offline once loaded.</p>
+              <p class="quest__note"><a href="/app/">Open Cards and Places</a> in the app.</p>
+            </div>
+          </article>
+        </div>
+        <p class="swipe-hint" aria-hidden="true">SWIPE ▶</p>
+      </div>
+    </section>
+
+    <!-- ============ TRY THE MVP ============ -->
+    <section class="section try" id="try" aria-labelledby="try-title">
+      <div class="wrap try__inner">
+        <div class="try__copy">
+          <header class="section-head section-head--left reveal">
+            <p class="kicker kicker--light">Live product</p>
+            <h2 id="try-title">Try Ask GodGom</h2>
+          </header>
+          <p class="try__lead reveal">Ask GodGom runs in your browser. No download, no sign-up. Type a question in your own language below, or <a href="/app/">open it full screen</a>. Answers are generated by Claude and can be wrong, so check important details with official sources.</p>
+          <ul class="features reveal">
+            <li><img src="assets/img/px/icon-chat.svg" alt="" width="32" height="32" loading="lazy" decoding="async"><div><strong>Ask in your language</strong><span>Type in any language. Claude answers in yours.</span></div></li>
+            <li><img src="assets/img/px/icon-tmoney.svg" alt="" width="32" height="32" loading="lazy" decoding="async"><div><strong>Survival cards</strong><span>Step-by-step help plus a Korean phrase you can play out loud.</span></div></li>
+            <li><img src="assets/img/px/icon-palace.svg" alt="" width="32" height="32" loading="lazy" decoding="async"><div><strong>Place stories</strong><span>Five short stories, each with one local tip.</span></div></li>
+            <li><img src="assets/img/px/icon-heart.svg" alt="" width="32" height="32" loading="lazy" decoding="async"><div><strong>Safety first</strong><span>Emergency numbers 112 (police) and 119 (fire and ambulance) are one tap away in the app, plus 1330, the tourist helpline for interpretation.</span></div></li>
+          </ul>
+          <div class="try__status reveal">
+            <span class="chip chip--green" id="mvp-chip">Live · powered by Claude</span>
+          </div>
+          <div class="try__cta reveal">
+            <a class="px-btn px-btn--primary" id="mvp-open" href="/app/" data-sfx="start">▶ Open Ask GodGom</a>
+            <a class="px-btn" href="#claude" data-sfx="select">How it uses Claude</a>
+          </div>
+        </div>
+
+        <div class="console reveal" id="console">
+          <div class="console__body">
+            <div class="console__screen" id="console-screen">
+              <div class="app" id="app">
+                <div class="app__bar">
+                  <img class="sprite" src="assets/img/px/sprite-godgom-face.png" alt="" width="32" height="32" loading="lazy" decoding="async">
+                  <span class="app__title">Ask GodGom</span>
+                  <span class="app__badge">LIVE</span>
+                </div>
+
+                <div class="app__view" data-view="ask" id="view-ask" role="tabpanel" aria-labelledby="tab-ask">
+                  <div class="chat" id="chat"></div>
+                  <div class="sr-only" aria-live="polite" id="chat-sr"></div>
+                  <div class="chat__chips" id="chat-chips"></div>
+                  <form class="chat__form" id="chat-form" autocomplete="off">
+                    <label class="sr-only" for="chat-input">Ask GodGom a travel question</label>
+                    <input id="chat-input" type="text" maxlength="200" placeholder="Ask about T-money, subway, help…">
+                    <button class="px-btn px-btn--primary px-btn--xs" type="submit" aria-label="Send">▶</button>
+                  </form>
+                </div>
+
+                <div class="app__view" data-view="cards" id="view-cards" role="tabpanel" aria-labelledby="tab-cards" hidden>
+                  <p class="app__hint">Survival cards · tap to flip</p>
+                  <div class="cards" id="cards"></div>
+                </div>
+
+                <div class="app__view" data-view="places" id="view-places" role="tabpanel" aria-labelledby="tab-places" hidden>
+                  <p class="app__hint">Place stories</p>
+                  <div class="places" id="places"></div>
+                </div>
+
+                <div class="app__tabs" role="tablist" aria-label="Ask GodGom preview">
+                  <button role="tab" id="tab-ask" aria-selected="true" aria-controls="view-ask" data-tab="ask"><img src="assets/img/px/icon-chat.svg" alt="" width="16" height="16" loading="lazy" decoding="async">Ask</button>
+                  <button role="tab" id="tab-cards" aria-selected="false" aria-controls="view-cards" data-tab="cards" tabindex="-1"><img src="assets/img/px/icon-tmoney.svg" alt="" width="16" height="16" loading="lazy" decoding="async">Cards</button>
+                  <button role="tab" id="tab-places" aria-selected="false" aria-controls="view-places" data-tab="places" tabindex="-1"><img src="assets/img/px/icon-palace.svg" alt="" width="16" height="16" loading="lazy" decoding="async">Places</button>
+                </div>
+              </div>
+            </div>
+            <div class="console__controls" aria-hidden="true">
+              <span class="dpad"><i></i><i></i><i></i><i></i></span>
+              <span class="console__brand">GODGOM BOY</span>
+              <span class="ab"><i>B</i><i>A</i></span>
+            </div>
+          </div>
+          <p class="console__caption">This is the live app. <a href="/app/">Open it full screen</a>. Double-check important details with official sources.</p>
+          <noscript><p class="console__caption">JavaScript is needed here. <a href="/app/">Open Ask GodGom</a> in its own page.</p></noscript>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ HOW ASK GODGOM USES CLAUDE ============ -->
+    <section class="section claude" id="claude" aria-labelledby="claude-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="kicker">Under the hood</p>
+          <h2 id="claude-title">How Ask GodGom uses Claude</h2>
+          <p class="section-lead">What the app actually does, nothing more.</p>
+        </header>
+        <div class="claude__grid">
+          <div class="claude__item"><h3>Claude API through a Worker</h3><p>Your question goes to a small Cloudflare Worker, which calls the Claude API (Anthropic's official SDK, model Claude Opus 5.5). The API key lives only as a server secret and is never sent to your browser.</p></div>
+          <div class="claude__item"><h3>Streaming answers</h3><p>Answers are streamed, so text appears as Claude writes it. If you close the page, generation is cancelled.</p></div>
+          <div class="claude__item"><h3>Prompt caching</h3><p>Each request carries the same fixed instructions: GodGom's persona plus a knowledge pack drawn from official Korean sources, each section with an "as of" date. That block is marked for prompt caching, so repeated requests read it from cache.</p></div>
+          <div class="claude__item"><h3>Five languages</h3><p>Suggested questions come in English, Spanish, Indonesian, Thai and Japanese. GodGom replies in the language you write in, with a short Korean phrase when it helps.</p></div>
+          <div class="claude__item"><h3>Emergency information</h3><p>If you mention danger, injury or an emergency, the instructions tell Claude to start with 112 (police), 119 (fire and ambulance) and 1330 (Korea Travel Hotline, interpretation). The app also shows these numbers permanently.</p></div>
+          <div class="claude__item"><h3>No sign-up, rate limits</h3><p>No account is needed. To prevent abuse, each visitor is limited to 5 chat requests per 60 seconds (per Cloudflare location) plus a best-effort 20 per 10 minutes. A request holds at most 12 messages of 1,000 characters.</p></div>
+          <div class="claude__item"><h3>No chat storage</h3><p>We do not store conversations. Server logs keep only token counts, status codes and request IDs. Your messages are processed by Anthropic to produce the answer. See <a href="/privacy">Privacy</a>.</p></div>
+          <div class="claude__item"><h3>Limits of the tool</h3><p>No web browsing, no tools, no bookings and no live data. If it is unsure it says so and points to an official source. Answers can still be wrong.</p></div>
+        </div>
+        <p class="claude__note">You can check that the live Claude connection is configured at <a href="/api/health">/api/health</a>. More on the <a href="/about">About page</a>.</p>
+        <div class="claude__links"><a class="px-btn px-btn--primary" href="/app/" data-sfx="start">▶ Open Ask GodGom</a><a class="px-btn" href="/about" data-sfx="select">About GodGom</a></div>
+      </div>
+    </section>
+
+    <!-- ============ YOUTUBE ============ -->
+    <section class="section yt" id="youtube" aria-labelledby="yt-title">
+      <div class="wrap">
+        <div class="yt__grid">
+          <div class="yt__copy">
+            <header class="section-head section-head--left reveal">
+              <p class="kicker">On YouTube</p>
+              <h2 id="yt-title">YouTube Shorts about Korea</h2>
+              <p class="section-lead">Our channel @kgodgom explains everyday Korea in short videos, with GodGom the bear as host.</p>
+            </header>
+
+            <div class="channel px-frame reveal">
+              <img class="channel__avatar sprite" src="assets/img/px/sprite-godgom-face.png" width="64" height="64" alt="" loading="lazy" decoding="async">
+              <div class="channel__meta">
+                <p class="channel__name">K-GodGom</p>
+                <p class="channel__handle">@kgodgom · 30+ public videos <span class="channel__asof">(as of 2026-10-11)</span></p>
+              </div>
+              <a class="px-btn px-btn--primary px-btn--sm channel__sub" id="yt-subscribe" href="https://www.youtube.com/channel/UC9X6EcLGQ9bB5MnH3yLayxQ?sub_confirmation=1" target="_blank" rel="noopener" data-sfx="start">▶ Subscribe</a>
+            </div>
+
+            <ul class="yt__topics reveal">
+              <li><img src="assets/img/px/icon-palace.svg" alt="" width="32" height="32" loading="lazy" decoding="async"><div><strong>Korea, explained</strong><span>Why Korea works the way it does, from Korean age to tipping.</span></div></li>
+              <li><img src="assets/img/px/icon-tmoney.svg" alt="" width="32" height="32" loading="lazy" decoding="async"><div><strong>Travel survival tips</strong><span>Subways, T-money, convenience stores and other first-day puzzles.</span></div></li>
+              <li><img src="assets/img/px/icon-heart.svg" alt="" width="32" height="32" loading="lazy" decoding="async"><div><strong>Quizzes and myths</strong><span>Short quizzes on Korean daily life and the founding myth of the bear.</span></div></li>
+            </ul>
+
+            <div class="yt__season px-frame reveal">
+              <p class="yt__season-label">Follow the channel</p>
+              <ol class="yt__how">
+                <li>Open YouTube and search <strong>@kgodgom</strong>.</li>
+                <li>Tap <strong>Subscribe</strong>, then the bell, to catch new shorts.</li>
+              </ol>
+            </div>
+          </div>
+
+          <div class="yt__player reveal">
+            <div class="phone">
+              <div class="phone__notch" aria-hidden="true"></div>
+              <div class="phone__screen" id="yt-screen">
+                <button class="lite" type="button" id="yt-lite" aria-label="Play the latest short">
+                  <img class="lite__thumb" id="yt-thumb" src="https://i.ytimg.com/vi/A-y54YsiMbY/oardefault.jpg" alt="" width="1080" height="1920" loading="lazy" decoding="async">
+                  <img class="lite__play" src="assets/img/px/icon-play.svg" alt="" width="64" height="64" loading="lazy" decoding="async">
+                  <span class="lite__handle">@kgodgom</span>
+                </button>
+              </div>
+            </div>
+            <p class="yt__now"><span class="chip chip--pink">Now playing</span> <span id="yt-now-title">What the '1' on KakaoTalk Really Means</span></p>
+          </div>
+        </div>
+
+        <div class="yt__latest">
+          <h3 class="yt__latest-title reveal">Latest shorts</h3>
+          <ol class="yt__list" id="yt-list" aria-label="Latest shorts"></ol>
+          <div class="yt__cta reveal">
+            <a class="px-btn px-btn--primary" href="https://www.youtube.com/channel/UC9X6EcLGQ9bB5MnH3yLayxQ?sub_confirmation=1" target="_blank" rel="noopener" data-sfx="start">▶ Subscribe @kgodgom</a>
+            <a class="px-btn" href="https://www.youtube.com/@kgodgom/shorts" target="_blank" rel="noopener" data-sfx="select">See all on YouTube</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CHARACTER ============ -->
+    <section class="company-strip" id="company" aria-labelledby="company-title">
+      <div class="wrap company-strip__inner">
+        <p class="kicker">Character</p>
+        <h2 id="company-title">GodGom</h2>
+        <p class="company-strip__facts">GodGom (<span lang="ko">갓곰</span>) is a gat-wearing Korean bear who helps visitors get around Korea. The name mixes <span lang="ko">갓</span> (gat, the Joseon scholar's hat) with <span lang="ko">곰</span> (bear), and the slang prefix <span lang="ko">갓-</span> for "the very best."</p>
+        <p><a class="px-btn px-btn--sm" href="/about" data-sfx="select">About GodGom</a> <a class="px-btn px-btn--sm" href="/privacy" data-sfx="select">Privacy</a> <a class="px-btn px-btn--sm" href="/terms" data-sfx="select">Terms</a></p>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="kicker">The mascot</p>
+          <h2 id="about-title">What's a GodGom?</h2>
+          <p class="section-lead">The name has two meanings, plus one bear. Tap the cards.</p>
+        </header>
+
+        <div class="equation">
+          <button class="word px-frame reveal" type="button" data-flip aria-pressed="false">
+            <span class="word__face word__face--front">
+              <img class="word__icon" src="assets/img/px/icon-gat.svg" alt="" width="48" height="48" loading="lazy" decoding="async">
+              <span class="word__ko" lang="ko">갓</span>
+              <span class="word__rom">gat</span>
+              <span class="word__def">The black horsehair hat of Joseon-era scholars. Dignified, a little dramatic, never taken off.</span>
+              <span class="word__more">TAP <span class="word__arrow" aria-hidden="true">▶</span> 2nd meaning</span>
+            </span>
+            <span class="word__face word__face--back">
+              <img class="word__icon" src="assets/img/px/icon-star.svg" alt="" width="48" height="48" loading="lazy" decoding="async">
+              <span class="word__ko" lang="ko">갓-</span>
+              <span class="word__rom">god-</span>
+              <span class="word__def">Korean internet slang for “the very best.” <span lang="ko">갓겜</span> is a god-tier game.</span>
+              <span class="word__more">TAP <span class="word__arrow" aria-hidden="true">◀</span> 1st meaning</span>
+            </span>
+          </button>
+          <span class="equation__op reveal" aria-hidden="true">+</span>
+          <div class="word px-frame reveal">
+            <span class="word__face">
+              <img class="word__icon sprite" src="assets/img/px/sprite-godgom-face.png" alt="" width="64" height="64" loading="lazy" decoding="async">
+              <span class="word__ko" lang="ko">곰</span>
+              <span class="word__rom">gom</span>
+              <span class="word__def">Bear. An Asiatic black bear (<span lang="ko">반달가슴곰</span>), to be precise. Ours just came in honey.</span>
+            </span>
+          </div>
+          <span class="equation__op reveal" aria-hidden="true">=</span>
+          <div class="word word--result px-frame reveal">
+            <span class="word__face">
+              <img class="word__icon" src="assets/img/px/icon-heart.svg" alt="" width="48" height="48" loading="lazy" decoding="async">
+              <span class="word__ko" lang="ko">갓곰</span>
+              <span class="word__rom">GodGom</span>
+              <span class="word__def">A god-tier bear in a gat. Hi.</span>
+            </span>
+          </div>
+        </div>
+        <p class="swipe-hint" aria-hidden="true">SWIPE ▶</p>
+
+        <div class="about__grid">
+          <div class="challenge px-frame reveal" id="challenge">
+            <p class="challenge__title">The 100-day challenge</p>
+            <p class="challenge__story">In Korea's founding myth, a bear is told to eat only mugwort and garlic and stay out of the sun for 100 days to become human. (In the oldest telling, she made it in just 21.) GodGom is going the full 100. Help him finish it.</p>
+            <div class="challenge__screen">
+              <div class="challenge__walker" aria-hidden="true"></div>
+              <img class="challenge__laugh" src="assets/img/godgom-laugh-cutout.webp" alt="GodGom laughing, still a bear" width="958" height="967" loading="lazy">
+              <p class="challenge__day">DAY <b id="day-count">000</b> / 100</p>
+              <span class="sr-only" aria-live="polite" id="day-sr"></span>
+              <div class="segbar" id="day-bar" aria-hidden="true"></div>
+            </div>
+            <div class="challenge__actions">
+              <button class="px-btn px-btn--sm" type="button" data-feed="mugwort"><img src="assets/img/px/icon-mugwort.svg" alt="" width="16" height="16" loading="lazy" decoding="async"> Feed mugwort</button>
+              <button class="px-btn px-btn--sm" type="button" data-feed="garlic"><img src="assets/img/px/icon-garlic.svg" alt="" width="16" height="16" loading="lazy" decoding="async"> Feed garlic</button>
+            </div>
+            <p class="challenge__result" id="challenge-result" hidden>RESULT: still a bear. By choice. ✦<br><span>He kept his fur, put on his best hanbok and set off to show the world around Korea.</span></p>
+            <button class="challenge__reset" type="button" id="challenge-reset" hidden>↺ Play again</button>
+          </div>
+
+          <div class="profile px-frame reveal">
+            <div class="spicy-pop" id="spicy-pop" aria-hidden="true" hidden><img src="assets/img/godgom-spicy-cutout.webp" alt="" width="946" height="967" loading="lazy"><p>Tteokbokki 1, GodGom 0.</p></div>
+            <p class="sr-only" role="status" aria-live="polite" id="spicy-sr"></p>
+            <div class="profile__portrait" aria-hidden="true">
+              <div class="sprite-stack">
+                <img class="sprite sprite--idle" src="assets/img/px/sprite-godgom-idle.png" alt="" loading="lazy" decoding="async">
+                <img class="sprite sprite--blink" src="assets/img/px/sprite-godgom-blink.png" alt="" loading="lazy" decoding="async">
+              </div>
+              <span class="profile__lv">LV.1</span>
+            </div>
+            <div class="profile__body">
+              <p class="profile__title">Character profile</p>
+              <dl class="profile__info">
+                <div><dt>Name</dt><dd>GodGom (<span lang="ko">갓곰</span>)</dd></div>
+                <div><dt>Role</dt><dd>Host of the travel helper</dd></div>
+                <div><dt>Species</dt><dd>Asiatic black bear (<span lang="ko">반달가슴곰</span>), honey-brown edition</dd></div>
+                <div><dt>Outfit</dt><dd>Hanbok vest, gat, sangtu topknot</dd></div>
+              </dl>
+              <ul class="stats">
+                <li class="statbar" style="--v:10"><span>Charm</span><b aria-hidden="true"></b><em>10</em></li>
+                <li class="statbar" style="--v:10"><span>Fact-checking</span><b aria-hidden="true"></b><em>10</em></li>
+                <li class="statbar" style="--v:9"><span>Patience</span><b aria-hidden="true"></b><em>9</em></li>
+                <li class="statbar statbar--tap" style="--v:3"><span><button type="button" id="spice-stat" class="statbar__btn" aria-label="Spice tolerance, 3 out of 10. Tap to test it.">Spice tolerance</button></span><b aria-hidden="true"></b><em>3</em></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <p class="about__name reveal">His full name is <strong>Sangtuteun Gom</strong> (<span lang="ko">상투튼곰</span>), “the bear who tied his topknot.” In Joseon Korea, tying the sangtu marked coming of age. <a href="/about">About GodGom</a>.</p>
+      </div>
+    </section>
+
+    <!-- ============ STAGES ============ -->
+    <section class="section stages dots" id="stages" aria-labelledby="stages-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="kicker">Illustrations</p>
+          <h2 id="stages-title">Where GodGom has been</h2>
+          <p class="section-lead">Scenes from the videos and the app, in 2D, 3D, ink and folk-painting styles.</p>
+        </header>
+        <ol class="stage-grid" id="stage-grid"></ol>
+        <p class="swipe-hint" aria-hidden="true">SWIPE ▶</p>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap contact__inner">
+        <div class="letter reveal" aria-hidden="true">
+          <img class="letter__icon" src="assets/img/px/icon-mail.svg" alt="" loading="lazy" decoding="async">
+          <div class="sprite-stack letter__bear">
+            <img class="sprite sprite--idle" src="assets/img/px/sprite-godgom-idle.png" alt="" loading="lazy" decoding="async">
+            <img class="sprite sprite--blink" src="assets/img/px/sprite-godgom-blink.png" alt="" loading="lazy" decoding="async">
+          </div>
+        </div>
+        <p class="kicker reveal">Contact</p>
+        <h2 class="reveal" id="contact-title">Find GodGom</h2>
+        <p class="section-lead reveal">The public channel is YouTube @kgodgom.</p>
+        <a class="contact__email reveal" href="https://www.youtube.com/@kgodgom" data-sfx="start">youtube.com/@kgodgom</a>
+        <div class="contact__actions reveal">
+          <a class="px-btn px-btn--primary" href="https://www.youtube.com/@kgodgom" data-sfx="start">▶ Open YouTube</a>
+          <button class="px-btn" type="button" id="copy-email" data-copy="https://www.youtube.com/@kgodgom">Copy channel link</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="saekdong" aria-hidden="true"></div>
+    <div class="ground" aria-hidden="true">
+      <img class="cloud cloud--f1" src="/assets/img/px/icon-cloud.svg" alt="" loading="lazy" decoding="async">
+      <img class="cloud cloud--f2" src="/assets/img/px/icon-cloud.svg" alt="" loading="lazy" decoding="async">
+      <div class="walker"></div>
+      <div class="grass"></div>
+    </div>
+    <div class="wrap site-footer__row">
+      <a class="brand brand--light" href="#top">
+        <img class="brand__face sprite" src="/assets/img/px/sprite-godgom-face.png" width="32" height="32" alt="" loading="lazy" decoding="async">
+        <span class="brand__name">K-GodGom</span>
+        <span class="brand__ko" lang="ko">갓곰</span>
+      </a>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="/app/">Ask GodGom</a>
+        <a href="/about">About</a>
+        <a href="/contact">Contact</a>
+        <a href="/privacy">Privacy</a>
+        <a href="/terms">Terms</a>
+        <a href="https://www.youtube.com/@kgodgom">YouTube @kgodgom</a>
+      </nav>
+      <div class="company">
+        <p lang="ko"><strong>갓곰 (K-GodGom)</strong> · YouTube <a href="https://www.youtube.com/@kgodgom">@kgodgom</a></p>
+        <p lang="en"><strong>K-GodGom</strong> · a gat-wearing Korean bear · YouTube <a href="https://www.youtube.com/@kgodgom">@kgodgom</a></p>
+      </div>
+      <p class="site-footer__legal">© 2026 K-GodGom (<span lang="ko">상투튼곰</span>). Ask GodGom answers are generated by AI and can be wrong; check important details with official sources. <span lang="ko">Ask GodGom의 답변은 AI가 생성하며 틀릴 수 있습니다. 중요한 내용은 공식 출처에서 확인하세요.</span></p>
+      <p class="site-footer__egg"><span class="site-footer__egg-keys">Psst: ↑ ↑ ↓ ↓ ← → ← → B A</span><span class="site-footer__egg-tap">Psst: tap me 5×</span></p>
+    </div>
+  </footer>
+
+
+  <nav class="m-nav" aria-label="Quick navigation">
+    <a href="#top" data-spy="top"><img src="assets/img/px/icon-gat.svg" alt="" width="32" height="32" loading="lazy" decoding="async"><span>Home</span></a>
+    <a href="/about"><img class="sprite" src="assets/img/px/sprite-godgom-face.png" alt="" width="32" height="32" loading="lazy" decoding="async"><span>About</span></a>
+    <a class="m-nav__main" href="/app/" data-spy="try" data-sfx="start"><img src="assets/img/px/icon-chat.svg" alt="" width="32" height="32" loading="lazy" decoding="async"><span>Ask GodGom</span></a>
+    <a href="#youtube" data-spy="youtube"><img src="assets/img/px/icon-play.svg" alt="" width="32" height="32" loading="lazy" decoding="async"><span>YouTube</span></a>
+    <a href="#contact" data-spy="contact"><img src="assets/img/px/icon-mail.svg" alt="" width="32" height="32" loading="lazy" decoding="async"><span>Contact</span></a>
+  </nav>
+
+  <dialog class="modal" id="modal" aria-labelledby="modal-title">
+    <div class="modal__box px-frame">
+      <div class="modal__head">
+        <p class="modal__title" id="modal-title"></p>
+        <button class="modal__close" type="button" data-close aria-label="Close">✕</button>
+      </div>
+      <div class="modal__body" id="modal-body"></div>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="fx-layer" id="fx-layer" aria-hidden="true"></div>
+
+  <script src="assets/js/shorts.js?v=20261011a"></script>
+  <script src="assets/js/main.js?v=20261011a" defer></script>
+</body>
+</html>
