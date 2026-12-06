@@ -1,0 +1,22 @@
+# Ask GodGom — Cloudflare Worker (static assets + API)
+# Local: cd deploy && npm install && npx wrangler dev --port 8788
+# Put the model key in a Worker secret. Do not commit it:
+#   npx wrangler secret put ANTHROPIC_API_KEY
+name = "kgodgom"
+main = "worker.js"
+compatibility_date = "2026-10-01"
+compatibility_flags = ["nodejs_compat"]
+
+[assets]
+directory = "../homepage"
+binding = "ASSETS"
+not_found_handling = "404-page"
+html_handling = "auto-trailing-slash"
+run_worker_first = true
+
+[vars]
+CLAUDE_MODEL = "claude-opus-5-5"
+CLAUDE_EFFORT = "low"
+
+[observability]
+enabled = true
