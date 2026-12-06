@@ -1,0 +1,16 @@
+{
+  "name": "kgodgom-deploy",
+  "private": true,
+  "type": "module",
+  "description": "K-GodGom static site + Ask GodGom API (Cloudflare Worker + static assets)",
+  "scripts": {
+    "dev": "wrangler dev --port 8788",
+    "deploy": "wrangler deploy"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.132.1"
+  },
+  "devDependencies": {
+    "wrangler": "^4.148.0"
+  }
+}
