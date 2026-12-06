@@ -1,0 +1,54 @@
+/* Shared styles for /about, /privacy, /terms and the company footer block. */
+.doc-body { background: var(--paper); }
+.doc-header { position: static; }
+.doc-nav { display: flex; flex-wrap: wrap; gap: 6px 18px; font-family: var(--font-pixel); font-size: 13px; justify-content: flex-end; }
+.doc-nav a { text-decoration: none; padding: 8px 4px; min-height: 24px; }
+.doc-nav a:hover, .doc-nav a:focus-visible, .doc-nav a[aria-current="page"] { color: var(--navy); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+@media (max-width: 560px) {
+  .doc-header .site-header__row { flex-wrap: wrap; row-gap: 4px; }
+  .doc-nav { width: 100%; justify-content: flex-start; }
+}
+.doc { max-width: 52rem; padding-block: 40px 64px; }
+.doc h1 { font-family: var(--font-display); font-size: clamp(2rem, 6vw, 3rem); line-height: 1.1; margin: 8px 0 14px; overflow-wrap: anywhere; }
+.doc h2 { font-family: var(--font-display); font-size: clamp(1.25rem, 3.4vw, 1.6rem); line-height: 1.2; margin: 34px 0 10px; }
+.doc p, .doc li, .doc dd { line-height: 1.65; overflow-wrap: anywhere; }
+.doc p { margin: 10px 0; }
+.doc ul { padding-left: 1.25rem; margin: 10px 0; }
+.doc li { margin: 8px 0; }
+.doc a { color: var(--navy); text-underline-offset: 3px; }
+.doc code { font-family: var(--font-pixel); font-size: .85em; background: var(--paper-2); padding: 1px 5px; }
+.doc-lead { font-size: 1.15rem; color: var(--ink-2); }
+.doc-meta { font-size: .95rem; color: var(--ink-2); }
+.doc-ko { color: var(--ink-2); }
+.doc-cta { display: flex; flex-wrap: wrap; gap: 12px; margin: 18px 0 6px; }
+.facts { display: grid; gap: 0; margin: 12px 0; background: var(--card); box-shadow: 0 -3px 0 0 var(--ink), 0 3px 0 0 var(--ink), -3px 0 0 0 var(--ink), 3px 0 0 0 var(--ink); }
+.facts > div { display: grid; grid-template-columns: minmax(9rem, 14rem) 1fr; gap: 4px 16px; padding: 10px 16px; border-bottom: 2px dashed var(--paper-2); }
+.facts > div:last-child { border-bottom: 0; }
+.facts dt { font-family: var(--font-pixel); font-size: 13px; color: var(--navy); }
+.facts dd { margin: 0; }
+@media (max-width: 560px) { .facts > div { grid-template-columns: 1fr; } }
+
+/* company block in the footer (every page) */
+.company { display: grid; gap: 8px; font-size: .9rem; line-height: 1.55; color: #D9DCEA; max-width: 60rem; }
+.company p { margin: 0; overflow-wrap: anywhere; }
+.company a { color: var(--honey-2); text-underline-offset: 3px; }
+.company strong { color: #fff; }
+@media (min-width: 900px) { .site-footer__row .company, .site-footer__row .site-footer__legal { grid-column: 1 / -1; } }
+
+/* How Ask GodGom uses Claude (homepage) */
+.claude__grid { display: grid; gap: 16px; margin-top: 8px; }
+@media (min-width: 760px) { .claude__grid { grid-template-columns: repeat(2, 1fr); } }
+.claude__item { background: var(--card); padding: 18px 20px; box-shadow: 0 -3px 0 0 var(--ink), 0 3px 0 0 var(--ink), -3px 0 0 0 var(--ink), 3px 0 0 0 var(--ink); }
+.claude__item h3 { font-family: var(--font-display); font-size: 1.15rem; margin-bottom: 6px; }
+.claude__item p { color: var(--ink-2); line-height: 1.6; margin: 0; overflow-wrap: anywhere; }
+.claude__note { margin-top: 18px; color: var(--ink-2); font-size: .95rem; }
+.claude__links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+
+/* company strip on the homepage */
+.company-strip { background: var(--paper-2); padding-block: 28px; }
+.company-strip__inner { display: grid; gap: 10px; }
+.company-strip p { margin: 0; line-height: 1.6; overflow-wrap: anywhere; }
+.company-strip .company-strip__facts { color: var(--ink-2); }
+.company-strip h2 { font-family: var(--font-display); font-size: clamp(1.4rem, 4vw, 1.9rem); line-height: 1.2; }
+.company-strip .kicker { margin: 0; }
+.channel__asof { font-size: .85em; opacity: .8; }
